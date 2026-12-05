@@ -85,13 +85,4 @@
 
 ---
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=UmaArasi-K&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UmaArasi-K&layout=compact&hide_border=true" alt="Top languages"/>
-</p>
-
----
-
 <p align="center"><i>Open to AI Engineer, GenAI and .NET developer roles in Bengaluru, Chennai, Hyderabad, India or remote.</i></p>
