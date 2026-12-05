@@ -24,7 +24,7 @@
 
 ### 🚧 Currently building
 
-**[SupportCopilot](https://github.com/UmaArasi-K/support-copilot)**: a GenAI customer-support assistant on Azure OpenAI
+**[SupportTicketAgent](https://github.com/UmaArasi-K/support-ticket-agent)**: a GenAI customer-support assistant on Azure OpenAI
 
 | Status | Feature |
 |:---:|---|
@@ -41,7 +41,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**SupportCopilot**](https://github.com/UmaArasi-K/support-copilot) | GenAI support assistant: triage, RAG, agent, evals | Python · FastAPI · Azure OpenAI · Pydantic · LangGraph |
+| [**SupportTicketAgent**](https://github.com/UmaArasi-K/support-ticket-agent) | GenAI support assistant: triage, RAG, agent, evals | Python · FastAPI · Azure OpenAI · Pydantic · LangGraph |
 | [**AI_Translator**](https://github.com/UmaArasi-K/AI_Translator) | Translates videos and PDFs into Indian languages | Python · FastAPI · Hugging Face · Whisper |
 | [**KSO Guesthouse Booking**](https://kso-guesthouse.web.app) | Live booking system for Kodaikanal Solar Observatory (IIA), with OTP login, email notifications and booking reports | React · Firebase |
 
