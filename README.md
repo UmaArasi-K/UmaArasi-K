@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Uma Arasi K 👋</h1>
+<h1 align="center">Hi, I'm Uma Arasi K 👩‍💻</h1>
 
 <p align="center">
   <b>Software developer moving from .NET into GenAI engineering</b><br/>
